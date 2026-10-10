@@ -49,6 +49,13 @@ Solid systems. Fewer headaches. Smarter workflows.
 **[403 Studio ↗](https://github.com/Matthew-Hawk/Build_403)**<br>
 Creative web design meets IT services. Purple, lime, and a little attitude.
 
+**[Z-Raid 🧟](https://github.com/Matthew-Hawk/Z-Raid)**<br>
+The dead took the world. Take it back.
+An 8-bit, text-based survival game where every Yes or No could be your last.
+
+**[›_ Shellify ✦](https://github.com/Matthew-Hawk/Shellify)**<br>
+Turn your words into PowerShell. Less syntax. More getting things done.
+
 <sub>🎓 BrainStation web development graduate. Learning by building, breaking, and figuring things out.</sub>
 
 ---
