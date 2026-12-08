@@ -47,14 +47,43 @@ Solid systems. Fewer headaches. Smarter workflows.
 
 ### 🚧 From the workbench
 
-**[Space Racer 🚀](https://github.com/Matthew-Hawk/Space-Racer)**<br>
-An offline iPhone arcade shooter. Drag to steer, dodge incoming fire, and chase your best score.
+#### 🛠️ Systems & automation
 
 **[Linux Operator Lab 🐧](https://github.com/Matthew-Hawk/Linux_Operator_Lab)**<br>
-Nginx is down. Can you get it running again? Practice diagnosing and fixing Linux incidents in your browser.
+Nginx is down. Is the service stopped, or did the filesystem fill up? Work through simulated Linux incidents in a browser terminal and verify each repair.
+
+**[›_ Shellify ✦](https://github.com/Matthew-Hawk/Shellify)**<br>
+Build a PowerShell script one command at a time. Reuse an input across steps, watch the script update as you edit, and export it when it’s ready.
+
+#### 🧰 Web apps & developer tools
+
+**[The Great Race ↗](https://github.com/Matthew-Hawk/TheGreatRace)**<br>
+A candidate comparison app with a publishing workflow behind it. Researchers attach sources, reviewers check statements, and readers can filter published claims by topic.
+
+**[Accessibility Contrast Playground 🎨](https://github.com/Matthew-Hawk/Accessibility-Contrast-Playground.)**<br>
+Try a text and background color pair, check its WCAG contrast ratio, and find the smallest lightness change that passes. Compare the result under different color vision simulations.
+
+**[StudyBench 📚](https://github.com/Matthew-Hawk/ComAStudy)**<br>
+A browser-based CompTIA A+ study tool with 57 practice activities. Revisit material through spaced review or take a practice exam that holds feedback until you finish.
+
+**[Filmmaker Portfolio 🎬](https://github.com/Matthew-Hawk/Portfolio-Template)**<br>
+My BrainStation capstone pairs a responsive React portfolio with a [Node.js and Express API](https://github.com/Matthew-Hawk/Flick-Finder_API). Pick a poster from Edgar Wright’s filmography to see movie details pulled from TMDB.
+
+#### 🎮 Games
+
+**[Space Racer 🚀](https://github.com/Matthew-Hawk/Space-Racer)**<br>
+A playable iPhone arcade prototype built with SwiftUI and SpriteKit. Drag to steer, dodge incoming fire, and chase a high score offline.
+
+**[Z-Raid 🧟](https://github.com/Matthew-Hawk/Z-Raid)**<br>
+A browser survival game with three linked raids. Your survivor and gear shape each encounter, and a noisy escape can bring the horde into the next one.
+
+#### 🎨 Web design
 
 **[M&H Construction ↗](https://github.com/Matthew-Hawk/M-H-Construction)**<br>
-A preview of a contractor’s website, built with Astro and TypeScript to showcase kitchens and bathrooms.
+An Astro and TypeScript website preview for a contractor, with project photography, Markdown articles, and motion that respects the visitor’s reduced-motion setting.
+
+**[403 Studio ↗](https://github.com/Matthew-Hawk/Build_403)**<br>
+A responsive studio concept for web design and IT services. Oversized type, purple and lime, and a layout built with plain HTML, CSS, and JavaScript.
 
 <sub>🎓 BrainStation web development graduate. Learning by building, breaking, and figuring things out.</sub>
 
